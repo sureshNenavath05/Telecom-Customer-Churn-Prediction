@@ -106,7 +106,7 @@ OPENROUTER_API_KEY=your-api-key-here
 
 ## 👨‍💻 Author
 
-M. Umesh Chandra<br>
+Nenavath Suresh<br>
 BTech Artificial Intelligence and Data Science (Batch 2022)<br> 
 Project: Telecom Churn Prediction + LLM Explanation
 
